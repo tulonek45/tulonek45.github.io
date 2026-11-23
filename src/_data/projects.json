@@ -1,6 +1,34 @@
 {
-  "fetchedAt": "2026-11-16T18:59:28.344Z",
+  "fetchedAt": "2026-11-23T20:39:53.819Z",
   "repositories": [
+    {
+      "name": "mc_sync_worker",
+      "html_url": "https://github.com/tulonek45/mc_sync_worker",
+      "description": null,
+      "language": "TypeScript",
+      "pushed_at": "2026-11-20T19:23:28Z"
+    },
+    {
+      "name": "bda-depression",
+      "html_url": "https://github.com/tulonek45/bda-depression",
+      "description": null,
+      "language": "Python",
+      "pushed_at": "2026-11-20T15:22:57Z"
+    },
+    {
+      "name": "BFMC-YOLO-Comparison",
+      "html_url": "https://github.com/tulonek45/BFMC-YOLO-Comparison",
+      "description": "A collection of util tools to train, validate and compare different YOLO models for BFMC/autonomous vehicle adaptations",
+      "language": "Python",
+      "pushed_at": "2026-11-18T18:03:07Z"
+    },
+    {
+      "name": "tulonek45.github.io",
+      "html_url": "https://github.com/tulonek45/tulonek45.github.io",
+      "description": null,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-16T18:59:29Z"
+    },
     {
       "name": "mc_sync",
       "html_url": "https://github.com/tulonek45/mc_sync",
@@ -9,32 +37,11 @@
       "pushed_at": "2026-11-15T15:53:50Z"
     },
     {
-      "name": "bda-depression",
-      "html_url": "https://github.com/tulonek45/bda-depression",
-      "description": null,
-      "language": "Python",
-      "pushed_at": "2026-11-13T14:09:04Z"
-    },
-    {
-      "name": "tulonek45.github.io",
-      "html_url": "https://github.com/tulonek45/tulonek45.github.io",
-      "description": null,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-09T20:19:26Z"
-    },
-    {
       "name": "cuda-radix-sort",
       "html_url": "https://github.com/tulonek45/cuda-radix-sort",
       "description": null,
       "language": "Cuda",
       "pushed_at": "2026-02-09T16:39:43Z"
-    },
-    {
-      "name": "BFMC-YOLO-Comparison",
-      "html_url": "https://github.com/tulonek45/BFMC-YOLO-Comparison",
-      "description": "A collection of util tools to train, validate and compare different YOLO models for BFMC/autonomous vehicle adaptations",
-      "language": null,
-      "pushed_at": "2025-10-30T10:11:21Z"
     }
   ]
 }
