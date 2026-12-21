@@ -1,19 +1,26 @@
 {
-  "fetchedAt": "2026-12-15T05:47:55.166Z",
+  "fetchedAt": "2026-12-21T18:19:08.554Z",
   "repositories": [
+    {
+      "name": "mc_sync_worker",
+      "html_url": "https://github.com/tulonek45/mc_sync_worker",
+      "description": null,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-17T00:35:30Z"
+    },
     {
       "name": "mc_sync",
       "html_url": "https://github.com/tulonek45/mc_sync",
       "description": null,
       "language": "Python",
-      "pushed_at": "2026-12-14T19:56:16Z"
+      "pushed_at": "2026-12-16T21:08:17Z"
     },
     {
       "name": "tulonek45.github.io",
       "html_url": "https://github.com/tulonek45/tulonek45.github.io",
       "description": null,
       "language": "JavaScript",
-      "pushed_at": "2026-12-07T22:13:25Z"
+      "pushed_at": "2026-12-15T05:47:56Z"
     },
     {
       "name": "bda-depression",
@@ -21,13 +28,6 @@
       "description": "Course project for CS-E5710 Bayesian data analysis",
       "language": "Python",
       "pushed_at": "2026-12-03T21:47:42Z"
-    },
-    {
-      "name": "mc_sync_worker",
-      "html_url": "https://github.com/tulonek45/mc_sync_worker",
-      "description": null,
-      "language": "TypeScript",
-      "pushed_at": "2026-11-20T19:23:28Z"
     },
     {
       "name": "BFMC-YOLO-Comparison",
